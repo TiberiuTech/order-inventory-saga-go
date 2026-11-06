@@ -3,6 +3,7 @@ module order-srv
 go 1.27.3
 
 require (
+	github.com/DATA-DOG/go-sqlmock v1.5.2
 	github.com/segmentio/kafka-go v0.4.51
 	google.golang.org/grpc v1.85.0
 	gorm.io/driver/postgres v1.6.3
